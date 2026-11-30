@@ -203,7 +203,34 @@ s.notes_slide.notes_text_frame.text = (
     "o quanto a gente acerta um cartão pela cara dele, e não pelo conteúdo."
 )
 
-# ---------------------------------------------------------------- 2. gancho
+# ---------------------------------------------------------------- 2. contexto geral
+s = new_slide(
+    "Início · o contexto",
+    "Estudo ativo com repetição espaçada",
+    "Antes do problema, o contexto em poucas palavras. Quem estuda com flashcards tenta lembrar a resposta, em vez de só reler: é o estudo ativo. "
+    "E revisa cada item em intervalos que crescem quando acerta: é a repetição espaçada. O Anki é um programa livre de flashcards que faz esse agendamento. "
+    "Depois de cada revisão a pessoa diz como foi, com quatro botões, e o Anki define a próxima data.",
+)
+column(s, 0.6, 1.85, 3.95, 3.3, "Estudo ativo", [
+    "Tentar lembrar a resposta, em vez de só reler",
+    "Lembrar dá trabalho, e é isso que fortalece a memória",
+], 17, TEAL)
+column(s, 4.7, 1.85, 3.95, 3.3, "Repetição espaçada", [
+    "Rever cada item em intervalos que **crescem** quando você acerta",
+    "O que é difícil volta logo; o que já se sabe volta só meses depois",
+], 17, ACCENT)
+column(s, 8.8, 1.85, 3.9, 3.3, "Anki", [
+    "Programa livre de **flashcards** que agenda as revisões",
+    "Cartão **Básico** (pergunta e resposta) ou **Cloze** (texto com lacunas)",
+], 17, NAVY)
+box(s, 0.6, 5.45, 12.1, 1.3, SAND)
+textbox(s, 0.9, 5.55, 5.3, 1.1, "Depois de cada revisão você diz como foi, e o Anki define a próxima data:", 18, NAVY, True, anchor=MSO_ANCHOR.MIDDLE)
+for i, (label, color) in enumerate([("Again", RED), ("Hard", ACCENT), ("Good", TEAL), ("Easy", BLUE)]):
+    px = 6.55 + i * 1.5
+    shape(s, MSO_SHAPE.ROUNDED_RECTANGLE, px, 5.85, 1.35, 0.55, color)
+    textbox(s, px, 5.85, 1.35, 0.55, label, 16, WHITE, True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+
+# ---------------------------------------------------------------- 3. gancho
 s = new_slide(
     "Início · o problema",
     "Você sabe a resposta ou conhece a cara do cartão?",
@@ -229,7 +256,7 @@ textbox(s, 0.9, 5.95, 11.5, 0.8, "Se você acerta o da esquerda e erra o da dire
 # ---------------------------------------------------------------- 3. contexto
 s = new_slide(
     "Início · o contexto",
-    "Repetição espaçada: acertou, o cartão some por meses",
+    "Para o agendador, acertar é acertar",
     "O Anki mostra cada cartão em intervalos que crescem a cada acerto. O agendador olha só o histórico de respostas. "
     "Para ele, acertar é acertar, tanto faz se você sabe o conteúdo ou só reconhece o cartão. Os valores do gráfico são ilustrativos.",
 )
