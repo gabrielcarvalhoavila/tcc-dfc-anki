@@ -518,7 +518,7 @@ s = new_slide(
     "Meio · a proposta",
     "Variantes nos próprios cartões, fora do estudo",
     "Além do estudo, o add-on tem um modo livre: o usuário gera variantes para um baralho inteiro, vê a prévia do custo e confirma. "
-    "As variantes ficam num banco pessoal e aparecem nas revisões com a chance que ele escolher. Foi testado com testes automáticos e num Anki isolado, mas ainda não com usuários.",
+    "As variantes ficam num banco pessoal e aparecem nas revisões com a chance que ele escolher.",
 )
 picture(s, "tela-configurar.png", 0.6, 1.85, 3.3, 3.85, align="left")
 picture(s, "tela-lote.png", 4.1, 1.85, 3.3, 3.3, align="left")
@@ -533,13 +533,12 @@ bullets(
     ],
     7.7, 1.9, 5.0, 4.4, 17, TEXT, 11,
 )
-textbox(s, 0.6, 6.45, 12.1, 0.3, "Testado com testes automáticos e num Anki isolado; ainda não avaliado com usuários.", 13, GREY, italic=True)
 
 # ---------------------------------------------------------------- 13. estudo
 s = new_slide(
     "Meio · o estudo",
     "Como o estudo foi feito",
-    "Um participante, estudante de vestibular, com coleção madura. Gerei variantes para 2.295 notas dele e ele estudou cerca de 40 cartões por dia durante 20 dias. "
+    "Um participante, estudante de vestibular, com coleção madura. Gerei variantes para 2.295 notas dele e ele estudou cerca de 50 cartões por dia durante 20 dias. "
     "Antes do primeiro sorteio, congelei hipóteses, definições e limiares num protocolo. Parei ao chegar a mil eventos válidos, como previsto.",
 )
 bullets(
@@ -547,7 +546,7 @@ bullets(
     [
         "**1 participante**, estudante de vestibular, com coleção madura (≈ 28.900 notas)",
         "**2.295 notas** e **10.162 variantes** geradas e validadas",
-        "Sessões diárias de ≈ 40 cartões, durante **20 dias**",
+        "Sessões diárias de ≈ 50 cartões, durante **20 dias**",
         "**1.009 eventos válidos** em 990 notas (630 de suspeitos e 379 de controles)",
         "Hipóteses, definições e limiares fixados em protocolo **antes do primeiro sorteio**",
     ],
@@ -607,17 +606,21 @@ bullets(
 s = new_slide(
     "Fim · resultados",
     "Como interpretar os resultados",
-    "O padrão previsto apareceu: só os suspeitos pioram. A dificuldade da variante não explica, porque os controles ficaram iguais. "
-    "O limite é a precisão: foram só 62 falhas. E apareceu uma pista exploratória, a variante sem imagem, que merece um estudo próprio.",
+    "O padrão previsto apareceu: o efeito da variante não é só dificuldade. A dificuldade da variante não explica, porque os controles ficaram iguais. "
+    "O limite é a precisão: foram só 62 respostas erradas, o botão Again, em 1.009 revisões. Com tão poucos erros, a estimativa tem margem grande. "
+    "Eu vi mais cinco pontos, mas a margem de erro ainda inclui o zero; ver um valor não é o mesmo que confirmá-lo. "
+    "A amostra só distinguiria de zero diferenças a partir de 9 pontos; confirmar cinco pontos pediria cerca de três vezes mais revisões. "
+    "E apareceu uma pista exploratória, a variante sem imagem, que merece um estudo próprio.",
 )
 bullets(
     s,
     [
         "O padrão previsto apareceu: **só os suspeitos pioram** com a variante (+5,4 pp)",
         "A dificuldade da variante não explica: os controles ficaram iguais (+0,5 pp)",
-        "Poucas falhas (62 em 1.009 eventos) limitam a precisão; detectar 5 pp pediria ≈ 3.300 eventos",
+        "Foram poucos erros: **62 respostas Again em 1.009 revisões**. Vimos +5,0 pp, mas a margem de erro (−1,3 a 11,2) ainda inclui o zero",
+        "**Confirmar** um efeito de 5 pp pediria ≈ 3 vezes mais revisões (≈ 3.300)",
     ],
-    0.6, 1.95, 7.2, 4.5, 22, TEXT, 16,
+    0.6, 1.95, 7.2, 4.5, 21, TEXT, 14,
 )
 box(s, 8.2, 1.95, 4.5, 4.3, PINK)
 textbox(s, 8.5, 2.15, 3.9, 0.35, "PISTA PARA O PRÓXIMO ESTUDO", 13, RED, True)
