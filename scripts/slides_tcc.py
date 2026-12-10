@@ -617,7 +617,7 @@ bullets(
     [
         "O padrão previsto apareceu: **só os suspeitos pioram** com a variante (+5,4 pp)",
         "A dificuldade da variante não explica: os controles ficaram iguais (+0,5 pp)",
-        "Foram poucos erros: **62 respostas Again em 1.009 revisões**. Vimos +5,0 pp, mas a margem de erro (−1,3 a 11,2) ainda inclui o zero",
+        "Foram poucos erros: **62 respostas Again em 1.009 revisões**. Com tão poucos, a estimativa de +5,0 pp tem uma margem de erro grande",
         "**Confirmar** um efeito de 5 pp pediria ≈ 3 vezes mais revisões (≈ 3.300)",
     ],
     0.6, 1.95, 7.2, 4.5, 21, TEXT, 14,
